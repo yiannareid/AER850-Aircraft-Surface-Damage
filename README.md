@@ -14,9 +14,32 @@ The folder contains:
 
 ## How to Run the Code
 
-1. Download the preprocessed dataset from the link above.
-2. Ensure the ZIP file is named phase_ii_processed.zip.
-3. Upload the ZIP file directly to My Drive in your own Google Drive.
-4. Open the Phase III notebook in Google Colab.
-5. Select Runtime > Run all.
-6. Authorize Google Drive access when prompted.
+### 1. Download the Dataset
+- Open the Google Drive link provided above.
+- Download the preprocessed dataset as a ZIP file.
+- Rename the downloaded file to `phase_ii_processed.zip`.
+- Do not extract the ZIP file.
+
+### 2. Upload the Dataset
+- Open your own Google Drive.
+- Select New > File upload.
+- Upload `phase_ii_processed.zip` directly to My Drive.
+- Do not place the ZIP file inside another folder.
+
+### 3. Open the Notebook
+- Open Google Colab.
+- Select File > Open notebook > GitHub.
+- Paste the URL of this GitHub repository.
+- Select the Phase III notebook.
+
+### 4. Run the Code
+- Select Runtime > Change runtime type.
+- Select a GPU as the hardware accelerator.
+- Select Runtime > Run all.
+- Authorize Google Drive access when prompted.
+
+The code automatically extracts the ZIP file and loads the
+preprocessed dataset. No changes to the dataset path are
+required, provided the ZIP file has the correct name,
+location and internal folder structure.
+
