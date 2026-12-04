@@ -15,8 +15,8 @@ The folder contains:
 ## How to Run the Code
 
 1. Download the preprocessed dataset from the link above.
-2. Upload the dataset to your own Google Drive.
-3. Open the Phase III notebook in Google Colab.
-4. Mount your Google Drive.
-5. Update the dataset path in the code.
-6. Select Runtime > Run all.
+2. Ensure the ZIP file is named phase_ii_processed.zip.
+3. Upload the ZIP file directly to My Drive in your own Google Drive.
+4. Open the Phase III notebook in Google Colab.
+5. Select Runtime > Run all.
+6. Authorize Google Drive access when prompted.
